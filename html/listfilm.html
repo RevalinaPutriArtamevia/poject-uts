@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Film</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #69a7ff;
+            --text-light: #cfe6ff;
+            --bg-dark: #000814;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at top, #0a2342, #000814);
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-light);
+            overflow-x: hidden;
+        }
+
+        /* FILM GRAIN EFFECT */
+        .film-grain {
+            position: fixed;
+            inset: 0;
+            background-image: url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+            opacity: 0.12;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        /* NAVBAR */
+        .main-nav {
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 20, 0.4);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 20;
+        }
+
+        .main-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 35px;
+        }
+
+        .main-nav a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-weight: 500;
+            transition: 0.3s;
+            letter-spacing: 1px;
+        }
+
+        .main-nav a:hover {
+            color: var(--primary);
+        }
+
+        .login-btn {
+            border: 1px solid var(--primary);
+            padding: 6px 15px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .login-btn:hover {
+            background: var(--primary);
+            color: #001024;
+        }
+
+        /* CONTENT SECTION */
+        .content-area {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            color: var(--primary);
+            font-size: 2.4rem;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            text-shadow: 0 0 15px rgba(100,150,255,0.3);
+        }
+
+        .back-link {
+            color: var(--primary);
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+
+        .back-link:hover {
+            opacity: 0.7;
+        }
+
+        /* FILM GRID */
+        .film-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 35px;
+            padding: 20px 40px;
+        }
+
+        .film-item {
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .film-item img {
+            width: 180px;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(100,150,255,0.25);
+            transition: 0.35s;
+        }
+
+        .film-item img:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 35px rgba(100,150,255,0.45);
+        }
+
+        .film-item h3 {
+            margin-top: 12px;
+            font-size: 1.1rem;
+            color: var(--text-light);
+        }
+
+        .film-item p {
+            margin-top: -5px;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            opacity: 0.4;
+            font-size: 0.85rem;
+            padding: 25px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="film-grain"></div>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="homepage.html">HOME</a></li>
+            <li><a href="listfilm.html">LIST FILM</a></li>
+        </ul>
+        <a href="login.html" class="login-btn">LOGIN</a>
+    </nav>
+
+    <div class="content-area">
+        <h1>Daftar Koleksi Film</h1>
+
+        <a href="homepage.html" class="back-link">⬅️ Kembali ke Beranda</a>
+
+        <div class="film-container">
+
+            <div class="film-item">
+                <img src="../img/coco.jpg" alt="Poster Film Coco">
+                <h3>Coco</h3>
+                <p>2017</p>
+            </div>
+
+            <div class="film-item">
+                <img src="../img/toystory.jpg" alt="Poster Film Toy Story">
+                <h3>Toy Story</h3>
+                <p>1995</p>
+            </div>
+
+            <div class="film-item">
+                <img src="../img/luca.jpg" alt="Poster Film Luca">
+                <h3>Luca</h3>
+                <p>2021</p>
+            </div>
+
+            <div class="film-item">
+                <img src="../img/trolls.jpg" alt="Poster Film Trolls">
+                <h3>Trolls</h3>
+                <p>2016</p>
+            </div>
+
+            <div class="film-item">
+                <img src="../img/zootopia.jpg" alt="Poster Film Zootopia">
+                <h3>Zootopia</h3>
+                <p>2016</p>
+            </div>
+
+            <div class="film-item">
+                <img src="../img/sing.jpg" alt="Poster Film Sing">
+                <h3>Sing</h3>
+                <p>2016</p>
+            </div>
+
+            <div class="film-item">
+                <img src="../img/hoteltransylvania.jpg" alt="Poster Hotel Transylvania">
+                <h3>Hotel Transylvania</h3>
+                <p>2012</p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>© 2025 Aplikasi Film — Cinematic Blue Interface</footer>
+
+</body>
+</html>

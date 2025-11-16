@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Akun</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #69a7ff;
+            --text-light: #cfe6ff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at top, #0a2342, #000814);
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-light);
+            overflow: hidden;
+        }
+
+        /* Film grain */
+        .film-grain {
+            position: fixed;
+            inset: 0;
+            background-image: url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+            opacity: 0.12;
+            pointer-events: none;
+        }
+
+        /* NAVBAR */
+        .main-nav {
+            padding: 15px 40px;
+            background: rgba(0,0,20,0.4);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .main-nav ul {
+            display: flex;
+            gap: 35px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .main-nav a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .main-nav a:hover {
+            color: var(--primary);
+        }
+
+        .login-btn {
+            padding: 6px 15px;
+            border-radius: 20px;
+            border: 1px solid var(--primary);
+            transition: 0.3s;
+        }
+
+        .login-btn:hover {
+            background: var(--primary);
+            color: #001024;
+        }
+
+        /* REGISTER CARD */
+        .glass-container {
+            width: 380px;
+            padding: 35px;
+            margin: 100px auto;
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 0 0 30px rgba(100,150,255,0.2);
+            backdrop-filter: blur(10px);
+            text-align: center;
+        }
+
+        .glass-container h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.3rem;
+            color: var(--primary);
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        /* Input Group */
+        .input-group {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 13px 40px 13px 12px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 8px;
+            outline: none;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            transition: 0.3s;
+        }
+
+        .input-group input:focus {
+            border-color: var(--primary);
+            background: rgba(255,255,255,0.12);
+        }
+
+        .input-group label {
+            position: absolute;
+            top: 50%;
+            left: 14px;
+            transform: translateY(-50%);
+            color: #a9c5ff;
+            pointer-events: none;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .input-group input:focus + label,
+        .input-group input:not(:placeholder-shown) + label {
+            top: -6px;
+            left: 10px;
+            padding: 0 4px;
+            background: #001024;
+            font-size: 0.78rem;
+            color: var(--primary);
+        }
+
+        .icon {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.1rem;
+            color: var(--primary);
+        }
+
+        /* Button */
+        .submit-btn {
+            width: 100%;
+            padding: 12px 0;
+            background: var(--primary);
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            color: #001024;
+            cursor: pointer;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #8bbdff;
+        }
+
+        .alt-action {
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+
+        .alt-action a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="film-grain"></div>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="homepage.html">HOME</a></li>
+            <li><a href="listfilm.html">LIST FILM</a></li>
+        </ul>
+        <a href="login.html" class="login-btn">LOGIN</a>
+    </nav>
+
+    <div class="glass-container">
+        <h1>REGISTER</h1>
+
+        <form>
+            <div class="input-group">
+                <input type="text" id="username" name="username" required placeholder=" ">
+                <label for="username">Nama Pengguna</label>
+                <span class="icon">👤</span>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="email" name="email" required placeholder=" ">
+                <label for="email">Email</label>
+                <span class="icon">✉️</span>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" name="password" required placeholder=" ">
+                <label for="password">Kata Sandi</label>
+                <span class="icon">🔒</span>
+            </div>
+
+            <button type="submit" class="submit-btn">REGISTER</button>
+        </form>
+
+        <div class="alt-action">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </div>
+    </div>
+
+</body>
+</html>

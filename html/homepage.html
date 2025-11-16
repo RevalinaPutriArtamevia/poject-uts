@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage Aplikasi Film</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #69a7ff;
+            --text-light: #cfe6ff;
+            --bg-dark: #000814;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at top, #0a2342, #000814);
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-light);
+            overflow-x: hidden;
+        }
+
+        .film-grain {
+            position: fixed;
+            inset: 0;
+            background-image: url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+            opacity: 0.12;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        /* NAVBAR */
+        .main-nav {
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 20, 0.4);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 20;
+        }
+
+        .main-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 35px;
+        }
+
+        .main-nav a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-weight: 500;
+            transition: 0.3s;
+            letter-spacing: 1px;
+        }
+
+        .main-nav a:hover {
+            color: var(--primary);
+        }
+
+        .login-btn {
+            border: 1px solid var(--primary);
+            padding: 6px 15px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .login-btn:hover {
+            background: var(--primary);
+            color: #001024;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            text-align: center;
+            padding: 80px 20px 40px;
+        }
+
+        .hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.6rem;
+            color: var(--primary);
+            letter-spacing: 3px;
+            text-shadow: 0 0 15px rgba(100,150,255,0.3);
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 10px auto 0;
+            font-size: 1rem;
+            opacity: 0.85;
+        }
+
+        /* FILM OF THE DAY */
+        .film-section {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .film-section h2 {
+            font-family: 'Cinzel', serif;
+            color: var(--primary);
+            letter-spacing: 2px;
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+        }
+
+        .poster {
+            width: 270px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(100,150,255,0.2);
+            transition: 0.3s;
+        }
+
+        .poster:hover {
+            transform: scale(1.04);
+            box-shadow: 0 0 35px rgba(100,150,255,0.35);
+        }
+
+        .see-more {
+            margin-top: 30px;
+        }
+
+        .see-more a {
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 60px;
+            text-align: center;
+            font-size: 0.85rem;
+            padding: 20px 0;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="film-grain"></div>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="homepage.html">HOME</a></li>
+            <li><a href="listfilm.html">LIST FILM</a></li>
+        </ul>
+        <a href="login.html" class="login-btn">LOGIN</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Selamat Datang di Aplikasi Film</h1>
+        <p>Jelajahi koleksi film terbaru, populer dan klasik dengan tampilan sinematik yang memanjakan mata.</p>
+    </section>
+
+    <section class="film-section">
+        <h2>Film Pilihan Hari Ini</h2>
+
+        <img src="../img/tangled.jpg" class="poster" alt="Poster Film Tangled">
+
+        <div class="see-more">
+            <p>Untuk melihat semua koleksi film, kunjungi halaman 
+                <a href="listfilm.html">Daftar Film</a>.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Aplikasi Film — Cinematic Blue Interface
+    </footer>
+
+</body>
+</html>
